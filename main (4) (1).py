@@ -5,11 +5,11 @@ from machine import RTC # RTC= REAL TIME  CLOCK, inbuilt function of pico that g
 rtc = RTC() #no clue calling function 
 # (year, month, day, weekday, hour, minute, second, 0). Weekday: Monday = 0 ... Wednesday = 2
 # SET THIS TO THE REAL CURRENT TIME BEFORE EACH RUN (the closing check depends on it)
-rtc.datetime((2026, 12, 25, 2, 18, 30, 0, 0)) #setting date, time(year,month, date, #COMPLETE IT AI, 18-time 30-mins, seconds  )
+rtc.datetime((2026, 12, 25, 2, 18, 30, 0, 0)) #setting date, time(year,month, date, 18-time 30-mins, seconds  )
 
 # ------ Wi-Fi settings (Pico W only, 2.4 GHz network) ------
-WIFI_SSID = "HUAWEI-2.4G-kZ7J"
-WIFI_PASSWORD = "12345678"
+WIFI_SSID = 
+WIFI_PASSWORD = 
 ###important
 
 # ------ Thresholds and Settings ------
